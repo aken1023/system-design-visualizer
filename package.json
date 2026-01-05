@@ -12,6 +12,8 @@
   "dependencies": {
     "@google/generative-ai": "^0.24.1",
     "clsx": "^2.1.1",
+    "gif.js": "^0.2.0",
+    "html-to-image": "^1.11.13",
     "lucide-react": "^0.555.0",
     "mermaid": "^11.12.1",
     "react": "^19.2.0",

@@ -24,7 +24,7 @@ const InfoPanel = ({ node, onClose }) => {
           style={{ color: "var(--text-primary)" }}
         >
           <Info className="w-5 h-5" style={{ color: "var(--accent-blue)" }} />
-          Component Details
+          元件詳情
         </h2>
         <button
           onClick={onClose}
@@ -49,7 +49,7 @@ const InfoPanel = ({ node, onClose }) => {
             className="text-xs uppercase tracking-wider font-semibold mb-1 block"
             style={{ color: "var(--text-muted)" }}
           >
-            Name
+            名稱
           </label>
           <h3
             className="text-2xl font-bold mb-1"
@@ -74,7 +74,7 @@ const InfoPanel = ({ node, onClose }) => {
             className="text-xs uppercase tracking-wider font-semibold mb-2 block flex items-center gap-2"
             style={{ color: "var(--text-muted)" }}
           >
-            <Activity className="w-4 h-4" /> Description
+            <Activity className="w-4 h-4" /> 描述
           </label>
           <p
             className="leading-relaxed text-sm"
@@ -89,7 +89,7 @@ const InfoPanel = ({ node, onClose }) => {
             className="text-xs uppercase tracking-wider font-semibold mb-2 block flex items-center gap-2"
             style={{ color: "var(--text-muted)" }}
           >
-            <Code2 className="w-4 h-4" /> Technologies
+            <Code2 className="w-4 h-4" /> 技術
           </label>
           <div className="flex flex-wrap gap-2">
             {node.data.tech.split(",").map((tech, i) => (

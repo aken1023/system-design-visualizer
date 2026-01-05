@@ -8,7 +8,7 @@ const UploadZone = ({ onUpload, isAnalyzing }) => {
       e.stopPropagation();
 
       if (e.dataTransfer.files && e.dataTransfer.files[0]) {
-        console.log("UploadZone: File dropped", e.dataTransfer.files[0]);
+        console.log("上傳區域：檔案已拖放", e.dataTransfer.files[0]);
         onUpload(e.dataTransfer.files[0]);
       }
     },
@@ -21,7 +21,7 @@ const UploadZone = ({ onUpload, isAnalyzing }) => {
   };
 
   const handleChange = (e) => {
-    console.log("UploadZone: File input changed", e.target.files);
+    console.log("上傳區域：檔案輸入已變更", e.target.files);
     if (e.target.files && e.target.files[0]) {
       onUpload(e.target.files[0]);
       e.target.value = null;
@@ -58,10 +58,10 @@ const UploadZone = ({ onUpload, isAnalyzing }) => {
             className="text-xl font-medium"
             style={{ color: "var(--text-secondary)" }}
           >
-            Analyzing System Architecture...
+            正在分析系統架構...
           </p>
           <p className="text-sm" style={{ color: "var(--text-muted)" }}>
-            Identifying components and relationships
+            識別元件與關聯關係中
           </p>
         </>
       ) : (
@@ -80,10 +80,10 @@ const UploadZone = ({ onUpload, isAnalyzing }) => {
               className="text-xl font-medium mb-2"
               style={{ color: "var(--text-primary)" }}
             >
-              Drop your system design here
+              將系統設計圖拖放到這裡
             </p>
             <p className="text-sm" style={{ color: "var(--text-secondary)" }}>
-              or click to browse (JPG, PNG)
+              或點擊瀏覽檔案（JPG、PNG）
             </p>
           </div>
         </>
